@@ -36,3 +36,7 @@ This are the default specifications used by Briey SoC at the moment
 | counter_trigger_value | 10 clock cycles | Can be changed during operation                              |
 | counter width         | 8 bit           | this implies the max value of counter_trigger_value          |
 | PSEL_NR               | 1               | Value of the line (0,1,2,3,...) and not the bit pattern (0,1,2,4,...) |
+
+
+#Tests
+**ToDO**
