@@ -37,6 +37,10 @@ This are the default specifications used by Briey SoC at the moment
 | counter width         | 8 bit           | this implies the max value of counter_trigger_value          |
 | PSEL_NR               | 1               | Value of the line (0,1,2,3,...) and not the bit pattern (0,1,2,4,...) |
 
+# Variations
+There are two variations of the watchdog:
+1. The "normal" watchdog
+2. WatchdogLED who's built to connect the interrupt to an LED. This component can keep the LED on long enought to be seen. Useful for first tries on the board.
 
 #Tests
-**ToDO**
+See Testing Page
