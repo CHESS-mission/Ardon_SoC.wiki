@@ -1,5 +1,9 @@
 # Source
-I'm trying to use the uart implemented in the spinalhdl library atm.
+I'm using the UART from the spinalhdl lib (`Apb3UartCtrl`)
+
+#Specification
+115200 8N1 : 115.2 kBaud, 8 data bits, 1 stop bit, no parity, 3.3V
+example packets: ...-------_-_______----... payload=1, ...-------_-_-___------------... payload = 11000101b
 
 # Interface
-The documentation of this uart is nearly no existent. I assume the registers to be as described in [this](https://spinalhdl.github.io/SpinalDoc-RTD/SpinalHDL/Examples/Advanced%20ones/memory_mapped_uart.html) example.
+APB3 interface as follows:
